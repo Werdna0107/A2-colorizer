@@ -13,7 +13,7 @@ The app is packaged as a single Windows `.exe` (~1.4 GB) with **all heavy depend
 bundled inside** — CUDA runtime, GPU libraries, ffmpeg and the neural models. Nothing to install:
 just download and run.
 
-**➡ [Download ColorizeA2.exe (Google Drive)](INSERT_GOOGLE_DRIVE_LINK_HERE)**
+**➡ [Download ColorizeA2.exe (Google Drive)](https://drive.google.com/file/d/1RjdtQm8jProMzbX48IfxIPEQl1Jc9QVA/view?usp=sharing)**
 
 No Python and no CUDA toolkit installation is required — but you do need an NVIDIA GPU (see
 **Requirements**).
